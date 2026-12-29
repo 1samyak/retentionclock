@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retentionclock"
+version = "0.1.0"
+description = "Versioned offline retention eligibility preview"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["fintech", "retention", "governance", "audit"]
+
+[project.scripts]
+retentionclock = "retentionclock.cli:main"
+
+[tool.setuptools]
+packages = ["retentionclock"]

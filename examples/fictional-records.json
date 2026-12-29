@@ -1,0 +1,21 @@
+{
+  "as_of": "2027-01-01T00:00:00Z",
+  "policies": [
+    {"category":"receipt","rule_id":"receipt-demo","version":"v1","effective_from":"2025-01-01T00:00:00Z","effective_until":"2027-01-01T00:00:00Z","retention_days":365},
+    {"category":"receipt","rule_id":"receipt-demo","version":"v2","effective_from":"2027-01-01T00:00:00Z","effective_until":null,"retention_days":30}
+  ],
+  "records": [
+    {"record_id":"R1","category":"receipt","anchor_at":"2026-12-02T00:00:00Z"},
+    {"record_id":"R2","category":"receipt","anchor_at":"2026-12-02T00:00:00Z"},
+    {"record_id":"R3","category":"receipt","anchor_at":"2026-12-02T00:00:01Z"},
+    {"record_id":"R4","category":"receipt","anchor_at":"2026-12-02T00:00:00Z"}
+  ],
+  "holds": [
+    {"hold_id":"H1","record_id":"R2","effective_from":"2026-12-31T00:00:00Z","effective_until":null}
+  ],
+  "hold_coverage": [
+    {"record_id":"R1","snapshot_at":"2027-01-01T00:00:00Z","complete":true},
+    {"record_id":"R2","snapshot_at":"2027-01-01T00:00:00Z","complete":true},
+    {"record_id":"R3","snapshot_at":"2027-01-01T00:00:00Z","complete":true}
+  ]
+}
